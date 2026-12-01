@@ -8,6 +8,8 @@ Mỗi app một thư mục. `assets/site.css` giữ toàn bộ layout; mỗi tra
 
 | App | Ô trong ASC | URL |
 |---|---|---|
+| Pillsip | Support URL | `https://khang-nguyen265.github.io/support/pillsip/` |
+| Pillsip | Privacy Policy URL (App Information) | `https://khang-nguyen265.github.io/support/pillsip/privacy.html` |
 | Fruitette | Support URL | `https://khang-nguyen265.github.io/support/fruitette/` |
 | Fruitette | Privacy Policy URL (App Information) | `https://khang-nguyen265.github.io/support/fruitette/privacy.html` |
 | Paper Worlds | Support URL | `https://khang-nguyen265.github.io/support/paper/` |
